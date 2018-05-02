@@ -53,6 +53,7 @@ If these facts are applied separately to each of the axes, when plotted on a gra
 
 If both axes are applied jointly, this graph is obtained:
 
+![](https://raw.githubusercontent.com/TheTrashcanPublishing/TerrestrialGravitation/master/Chart2.gif)
 
 ## OK, So What Does All This Mean for Simulations, Games, and Other Software?
 
