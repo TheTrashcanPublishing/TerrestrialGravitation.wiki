@@ -49,6 +49,7 @@ y(t)=y(0)+ v_y (0)+1/2 gt^2
 
 If these facts are applied separately to each of the axes, when plotted on a graph using sample initial velocities for each direction, the following is obtained:
 
+![](https://raw.githubusercontent.com/TheTrashcanPublishing/TerrestrialGravitation/master/Chart1.gif)
 
 If both axes are applied jointly, this graph is obtained:
 
